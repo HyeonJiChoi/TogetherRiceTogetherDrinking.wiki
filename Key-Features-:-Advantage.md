@@ -1,1 +1,1 @@
-<img width="586" alt="장점" src="https://user-images.githubusercontent.com/44078732/55697779-f267d600-59fd-11e9-9064-989c754419ca.png">
+<img width="700" alt="장점" src="https://user-images.githubusercontent.com/44078732/55697779-f267d600-59fd-11e9-9064-989c754419ca.png">
