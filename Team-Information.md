@@ -1,7 +1,7 @@
-## Member info
+## Roles and Info
 
-  
-## Roles
+
+<img width="511" alt="역할" src="https://user-images.githubusercontent.com/44078732/55697701-838a7d00-59fd-11e9-80f4-8280bbccd33c.png">
 
   
 ## TimeLine
