@@ -1,1 +1,1 @@
-Welcome to the TogetherRiceTogetherDrinking wiki!
+<img width="700" alt="asd" src="https://user-images.githubusercontent.com/44078732/55698183-ae75d080-59ff-11e9-8d0d-858bf5799468.PNG">
