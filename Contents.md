@@ -21,7 +21,7 @@
 
 ### Meeting Maker
 
-![image](https://user-images.githubusercontent.com/44078732/58777037-53c7b200-8607-11e9-938a-daf72b0de1a8.png)
+![image](https://user-images.githubusercontent.com/44078732/58777079-8671aa80-8607-11e9-80af-9bf7a0e7b121.png)
 
 ---
 
