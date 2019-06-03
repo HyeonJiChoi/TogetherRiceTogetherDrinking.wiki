@@ -25,4 +25,8 @@
 
 ---
 
-![image](https://user-images.githubusercontent.com/44078732/58776740-e582ef80-8606-11e9-9dc2-400011500edd.png)
+![image](https://user-images.githubusercontent.com/44078732/58776740-e582ef80-8606-11e9-9dc2-400011500edd.png)  
+
+### Specific Info. Meeting Room
+
+![image](https://user-images.githubusercontent.com/44078732/58777124-bde05700-8607-11e9-832d-58079bf9977f.png)
