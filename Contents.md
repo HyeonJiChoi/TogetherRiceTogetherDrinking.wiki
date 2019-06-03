@@ -2,8 +2,7 @@
 
 ![image](https://user-images.githubusercontent.com/44078732/58777498-85417d00-8609-11e9-88bc-51de217db772.png)
 
-<img width="700" alt="Join2" src="https://user-images.githubusercontent.com/44078732/55697931-88036580-59fe-11e9-8e2f-a7c5b7014a1d.png">
-
+![image](https://user-images.githubusercontent.com/44078732/58777523-a1ddb500-8609-11e9-92fe-292abbd74c3a.png)
 ---
 
 ![image](https://user-images.githubusercontent.com/44078732/58776719-cf752f00-8606-11e9-9a06-4b9ef2ec358b.png)
