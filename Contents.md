@@ -6,7 +6,8 @@
 
 ---
 
-<img width="700" alt="Join3" src="https://user-images.githubusercontent.com/44078732/55697932-88036580-59fe-11e9-8782-0277a6a7c4ff.png">
+![image](https://user-images.githubusercontent.com/44078732/58776719-cf752f00-8606-11e9-9a06-4b9ef2ec358b.png)
+
 
 ## Main
 
@@ -16,8 +17,7 @@
 
 ---
 
-<img width="700" alt="Main_seek2" src="https://user-images.githubusercontent.com/44078732/55698045-10820600-59ff-11e9-9b4c-9cc35752d4f6.png">
-
+![image](https://user-images.githubusercontent.com/44078732/58776784-077c7200-8607-11e9-8025-4092de52c59a.png)
 
 ### Meeting Maker
 
@@ -25,6 +25,4 @@
 
 ---
 
-<img width="700" alt="Main_make3" src="https://user-images.githubusercontent.com/44078732/55698061-1b3c9b00-59ff-11e9-8436-a36532f56e35.PNG">
-
-<img width="700" alt="Main_make" src="https://user-images.githubusercontent.com/44078732/55698062-1b3c9b00-59ff-11e9-8139-a002b38c88a7.png">
+![image](https://user-images.githubusercontent.com/44078732/58776740-e582ef80-8606-11e9-9dc2-400011500edd.png)
