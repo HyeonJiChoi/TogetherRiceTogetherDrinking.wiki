@@ -1,6 +1,6 @@
 ## Join
 
-<img width="700" alt="Join1" src="https://user-images.githubusercontent.com/44078732/55697933-889bfc00-59fe-11e9-926e-6286a1a735f1.png">
+![image](https://user-images.githubusercontent.com/44078732/58777498-85417d00-8609-11e9-88bc-51de217db772.png)
 
 <img width="700" alt="Join2" src="https://user-images.githubusercontent.com/44078732/55697931-88036580-59fe-11e9-8e2f-a7c5b7014a1d.png">
 
