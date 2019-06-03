@@ -1,1 +1,1 @@
-<img width="700" alt="기술" src="https://user-images.githubusercontent.com/44078732/55697788-fe539800-59fd-11e9-8609-599a0e8d8901.png">
+![image](https://user-images.githubusercontent.com/44078732/58777252-6b536a80-8608-11e9-88dc-681bc7e4177a.png)
